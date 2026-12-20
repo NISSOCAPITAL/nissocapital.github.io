@@ -20,12 +20,12 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700&amp;family=Zen+Kaku+Gothic+New:wght@400;500;700&amp;display=swap">
 <style>
 body{margin:0}
-a{color:#0F3B36}a:hover{color:#2B6B62}
-a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid #D4A940;outline-offset:2px}
+a{color:#12303A}a:hover{color:#0A6A70}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid #E8BE55;outline-offset:2px}
 img{max-width:100%}
 .sim{
-    --green:#0F3B36; --green-line:#24605A; --gold:#D4A940;
-    --ground:#F2F5F4; --line:#E1E7E5; --ink:#1A1D23; --body:#3D424C; --muted:#545A66;
+    --green:#12303A; --green-line:rgba(255,255,255,.3); --gold:#E8BE55;
+    --ground:#F4F8F8; --line:#D5E6E7; --ink:#12303A; --body:#3E4C5A; --muted:#5A6673;
     --warn-bg:#FFF8EA; --warn-line:#E8D5A8; --warn-ink:#6B4E16; --neg:#7A2E12;
   }
 .sim *{box-sizing:border-box}
@@ -36,25 +36,25 @@ img{max-width:100%}
 .sim h2{margin:0;font-size:19px;color:var(--green)}
 .sim h3{margin:0;font-size:16px;color:var(--green)}
 .sim .head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-.sim button.reset{min-height:44px;padding:0 16px;background:transparent;border:1px solid #C9D4D1;color:var(--green);font:inherit;font-size:13px;cursor:pointer}
+.sim button.reset{min-height:44px;padding:0 16px;background:transparent;border:1px solid #D5E6E7;color:var(--green);font:inherit;font-size:13px;cursor:pointer}
 .sim .field{display:flex;flex-direction:column;gap:6px}
 .sim .row{display:flex;justify-content:space-between;align-items:center;gap:12px}
 .sim .field label{font-size:15px;font-weight:700;color:var(--green)}
 .sim .num{display:flex;align-items:center;gap:6px}
-.sim .num input{width:110px;min-height:40px;padding:0 10px;border:1px solid #C9D4D1;font:inherit;font-size:16px;font-weight:700;color:var(--green);text-align:right}
+.sim .num input{width:110px;min-height:40px;padding:0 10px;border:1px solid #D5E6E7;font:inherit;font-size:16px;font-weight:700;color:var(--green);text-align:right}
 .sim .num span{font-size:13px;color:var(--muted);min-width:34px}
 .sim input[type=range]{width:100%;accent-color:var(--green);min-height:28px}
 .sim .hint{font-size:12px;color:var(--muted)}
 .sim input:focus-visible,.sim button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 .sim .hero{background:var(--green);color:#fff;padding:clamp(20px,4vw,36px);display:flex;flex-direction:column;gap:6px}
-.sim .hero .label{font-size:14px;color:#D3E3DF}
+.sim .hero .label{font-size:14px;color:#FAFCFC}
 .sim .big{font-family:'Shippori Mincho B1','Hiragino Mincho ProN','Yu Mincho',serif;font-size:clamp(38px,6vw,54px);font-weight:700;line-height:1.15}
 .sim .big small{font-size:22px}
 .sim .big.neg{color:#F5C9B3}
 .sim .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--green-line);margin-top:14px}
 .sim .pair div{background:var(--green);padding:12px 0;display:flex;flex-direction:column}
 .sim .pair div+div{padding-left:16px}
-.sim .pair span:first-child{font-size:12px;color:#A7C2BC}
+.sim .pair span:first-child{font-size:12px;color:#FAFCFC}
 .sim .pair span:last-child{font-size:19px;font-weight:700}
 .sim .bars{display:grid;grid-template-columns:72px minmax(0,1fr);gap:10px 12px;align-items:center;font-size:13px}
 .sim .bars b{color:var(--green)}
@@ -79,40 +79,40 @@ img{max-width:100%}
 <link rel="stylesheet" href="/assets/mobile.css">
 </head>
 <body>
-<div style="font-family: 'Zen Kaku Gothic New', 'Hiragino Sans', 'Yu Gothic', sans-serif; color: #1A1D23; background: #FFFFFF; line-height: 1.85; letter-spacing: 0.02em">
+<div style="font-family: 'Zen Kaku Gothic New', 'Hiragino Sans', 'Yu Gothic', sans-serif; color: #12303A; background: #FFFFFF; line-height: 1.85; letter-spacing: 0.02em">
 
 <!-- Header -->
-<header style="border-bottom: 1px solid #E1E7E5; background: #FFFFFF">
+<header style="border-bottom: 1px solid #D5E6E7; background: #FFFFFF">
 <div style="max-width: 1240px; margin: 0 auto; padding: 18px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px">
-<a href="/" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #0F3B36">
+<a href="/" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #12303A">
 <img src="/assets/logo-horizontal.png" alt="NISSO CAPITAL" style="height: 52px; width: auto; display: block">
-<span style="font-size: 12px; color: #545A66; letter-spacing: 0.08em; padding-left: 14px; border-left: 1px solid #E1E7E5; line-height: 1.4">NISSOキャピタル<br>株式会社</span>
+<span style="font-size: 12px; color: #5A6673; letter-spacing: 0.08em; padding-left: 14px; border-left: 1px solid #D5E6E7; line-height: 1.4">NISSOキャピタル<br>株式会社</span>
 </a>
 <button type="button" class="nav-btn" aria-label="メニューを開く" aria-controls="gnav" aria-expanded="false" onclick="var o=this.closest('header').classList.toggle('nav-open');this.setAttribute('aria-expanded',o)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
 <nav id="gnav" aria-label="メインメニュー" onclick="if(event.target.closest('a')){var h=this.closest('header');h.classList.remove('nav-open');h.querySelector('.nav-btn').setAttribute('aria-expanded',false)}" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 28px; font-size: 14px; font-weight: 500">
 <a href="/#about" style="text-decoration: none; padding: 10px 0">会社概要</a>
 <a href="/services/" style="text-decoration: none; padding: 10px 0">事業内容</a>
 <a href="/invest/" style="text-decoration: none; padding: 10px 0">不動産投資について</a>
-<a href="/simulator/" aria-current="page" style="text-decoration: none; padding: 10px 0; border-bottom: 2px solid #0F3B36">シミュレーション</a>
+<a href="/simulator/" aria-current="page" style="text-decoration: none; padding: 10px 0; border-bottom: 2px solid #12303A">シミュレーション</a>
 <a href="/#company" style="text-decoration: none; padding: 10px 0">会社情報</a>
 <a href="/privacy/" style="text-decoration: none; padding: 10px 0">個人情報保護方針</a>
-<a href="/contact/" style="text-decoration: none; padding: 12px 22px; background: #0F3B36; color: #FFFFFF">お問い合わせ</a>
+<a href="/contact/" style="text-decoration: none; padding: 12px 22px; background: #0299A1; color: #FFFFFF">お問い合わせ</a>
 </nav>
 </div>
 </header>
 
 <!-- Page title -->
-<section style="background: #0F3B36; color: #FFFFFF">
+<section style="background: #0299A1; color: #FFFFFF">
 <div style="max-width: 1240px; margin: 0 auto; padding: 72px 32px 64px; display: flex; flex-direction: column; gap: 14px">
-<p style="margin: 0; font-size: 13px; color: #A7C2BC"><a href="/" style="color: #D3E3DF">ホーム</a>　／　収支シミュレーション</p>
-<p style="margin: 8px 0 0; font-size: 13px; letter-spacing: 0.24em; color: #D4A940; font-weight: 700">SIMULATION</p>
+<p style="margin: 0; font-size: 13px; color: #FAFCFC"><a href="/" style="color: #FAFCFC">ホーム</a>　／　収支シミュレーション</p>
+<p style="margin: 8px 0 0; font-size: 13px; letter-spacing: 0.24em; color: #FFF3CF; font-weight: 700">SIMULATION</p>
 <h1 style="margin: 0; font-family: 'Shippori Mincho B1', 'Hiragino Mincho ProN', 'Yu Mincho', serif; font-size: clamp(32px, 4vw, 48px); line-height: 1.4; letter-spacing: 0.06em">収支シミュレーション</h1>
-<p style="margin: 0; font-size: 16px; color: #D3E3DF; max-width: 40em">物件価格や家賃、ローン条件を動かして、マンション経営の月々の収支の目安を確認できます。</p>
+<p style="margin: 0; font-size: 16px; color: #FAFCFC; max-width: 40em">物件価格や家賃、ローン条件を動かして、マンション経営の月々の収支の目安を確認できます。</p>
 </div>
 </section>
 
 <!-- Simulator -->
-<section class="sim" style="background: #F2F5F4; padding: 48px 16px 72px">
+<section class="sim" style="background: #F4F8F8; padding: 48px 16px 72px">
 <div class="wrap">
   <section class="panel inputs" aria-labelledby="t-in">
     <div class="head">
@@ -160,7 +160,7 @@ img{max-width:100%}
   </section>
 
   <div class="caution">
-    <p><strong style="color:#3D424C">ご注意</strong></p>
+    <p><strong style="color:#3E4C5A">ご注意</strong></p>
     <p>※本シミュレーションは、入力条件にもとづく概算です。実際の収支や利回りを保証するものではありません。</p>
     <p>※ローン返済額は元利均等返済で計算しています。金利は返済期間を通じて一定と仮定しています。</p>
     <p>※固定資産税・都市計画税、修繕費、入退去時の原状回復費、購入時の諸費用、所得税・住民税などは含まれていません。</p>
@@ -170,20 +170,20 @@ img{max-width:100%}
 </section>
 
 <!-- Contact -->
-<section id="contact" style="background: #F2F5F4">
+<section id="contact" style="background: #F4F8F8">
 <div style="max-width: 1240px; margin: 0 auto; padding: 112px 32px">
-<div style="background: #0F3B36; color: #FFFFFF; padding: 64px clamp(24px, 5vw, 72px); display: flex; flex-wrap: wrap; align-items: center; gap: 40px 64px">
+<div style="background: #0299A1; color: #FFFFFF; padding: 64px clamp(24px, 5vw, 72px); display: flex; flex-wrap: wrap; align-items: center; gap: 40px 64px">
 <div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
-<p style="margin: 0; font-size: 13px; letter-spacing: 0.24em; color: #D4A940; font-weight: 700">CONTACT</p>
+<p style="margin: 0; font-size: 13px; letter-spacing: 0.24em; color: #FFF3CF; font-weight: 700">CONTACT</p>
 <h2 style="margin: 0; font-family: 'Shippori Mincho B1', 'Hiragino Mincho ProN', 'Yu Mincho', serif; font-size: clamp(26px, 2.8vw, 36px); line-height: 1.5">お気軽にご相談ください</h2>
-<p style="margin: 0; font-size: 15px; color: #D3E3DF">不動産に関するお問い合わせは、お電話・メールフォーム・LINEよりご相談ください。</p>
+<p style="margin: 0; font-size: 15px; color: #FAFCFC">不動産に関するお問い合わせは、お電話・メールフォーム・LINEよりご相談ください。</p>
 </div>
 <div style="flex: 1 1 360px; min-width: 0; display: flex; flex-wrap: wrap; gap: 16px">
-<a href="tel:0528552699" style="flex: 1 1 100%; display: flex; flex-direction: column; gap: 4px; padding: 22px 26px; background: #FFFFFF; color: #0F3B36; text-decoration: none">
-<span style="font-size: 12px; color: #545A66">お電話（10:00〜20:00／水曜定休）</span>
+<a href="tel:0528552699" style="flex: 1 1 100%; display: flex; flex-direction: column; gap: 4px; padding: 22px 26px; background: #FFFFFF; color: #12303A; text-decoration: none">
+<span style="font-size: 12px; color: #5A6673">お電話（10:00〜20:00／水曜定休）</span>
 <span style="font-size: 26px; font-weight: 700; letter-spacing: 0.06em">052-855-2699</span>
 </a>
-<a href="/contact/" style="flex: 1 1 200px; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 22px 26px; min-height: 64px; background: #D4A940; color: #0F3B36; text-decoration: none; font-weight: 700; font-size: 16px">メールフォームで相談
+<a href="/contact/" style="flex: 1 1 200px; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 22px 26px; min-height: 64px; background: #E8BE55; color: #12303A; text-decoration: none; font-weight: 700; font-size: 16px">メールフォームで相談
 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14"></rect><path d="M3 7l9 6 9-6"></path></svg></a>
 <a href="https://line.me/R/ti/p/@658qlmxa" target="_blank" rel="noopener" style="flex: 1 1 200px; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 22px 26px; min-height: 64px; background: #06C755; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 16px">LINEで相談
 <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.9-3.5 8-6C21.4 14.2 22 12.7 22 11c0-4.4-4.5-8-10-8z"></path></svg></a>
@@ -193,7 +193,7 @@ img{max-width:100%}
 </section>
 
 <!-- Footer -->
-<footer style="background: #0A2A26; color: #BFD3CE">
+<footer style="background: #0A6A70; color: #FAFCFC">
 <div style="max-width: 1240px; margin: 0 auto; padding: 64px 32px 32px; display: flex; flex-direction: column; gap: 40px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px">
 <div style="display: flex; flex-direction: column; gap: 10px; font-size: 13px; line-height: 1.9">
@@ -204,16 +204,16 @@ img{max-width:100%}
 <span>宅地建物取引業 愛知県知事（1）第25237号</span>
 </div>
 <nav aria-label="フッターメニュー" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 48px; font-size: 14px; align-content: start">
-<a href="/" style="color: #E2EDEA; text-decoration: none; padding: 8px 0">ホーム</a>
-<a href="/#about" style="color: #E2EDEA; text-decoration: none; padding: 8px 0">会社概要</a>
-<a href="/services/" style="color: #E2EDEA; text-decoration: none; padding: 8px 0">事業内容</a>
-<a href="/invest/" style="color: #E2EDEA; text-decoration: none; padding: 8px 0">不動産投資について</a>
-<a href="/simulator/" style="color: #E2EDEA; text-decoration: none; padding: 8px 0">収支シミュレーション</a>
-<a href="/contact/" style="color: #E2EDEA; text-decoration: none; padding: 8px 0">お問い合わせ</a>
-<a href="/privacy/" style="color: #E2EDEA; text-decoration: none; padding: 8px 0">個人情報保護方針</a>
+<a href="/" style="color: #FAFCFC; text-decoration: none; padding: 8px 0">ホーム</a>
+<a href="/#about" style="color: #FAFCFC; text-decoration: none; padding: 8px 0">会社概要</a>
+<a href="/services/" style="color: #FAFCFC; text-decoration: none; padding: 8px 0">事業内容</a>
+<a href="/invest/" style="color: #FAFCFC; text-decoration: none; padding: 8px 0">不動産投資について</a>
+<a href="/simulator/" style="color: #FAFCFC; text-decoration: none; padding: 8px 0">収支シミュレーション</a>
+<a href="/contact/" style="color: #FAFCFC; text-decoration: none; padding: 8px 0">お問い合わせ</a>
+<a href="/privacy/" style="color: #FAFCFC; text-decoration: none; padding: 8px 0">個人情報保護方針</a>
 </nav>
 </div>
-<div style="border-top: 1px solid #1D4540; padding-top: 24px; font-size: 12px; color: #8FAAA4">© NISSO CAPITAL Co., Ltd. All Rights Reserved.</div>
+<div style="border-top: 1px solid rgba(255,255,255,.22); padding-top: 24px; font-size: 12px; color: #D5E6E7">© NISSO CAPITAL Co., Ltd. All Rights Reserved.</div>
 </div>
 </footer>
 

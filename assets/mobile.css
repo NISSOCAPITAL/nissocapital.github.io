@@ -2,10 +2,10 @@
 @media (max-width:640px){
 header>div{padding:10px 20px!important;gap:0!important}
 header>div>a:first-child img{height:40px!important}
-.nav-btn{display:flex;align-items:center;justify-content:center;width:44px;height:44px;margin-left:auto;padding:0;border:1px solid #E1E7E5;background:#FFFFFF;color:#0F3B36;cursor:pointer}
+.nav-btn{display:flex;align-items:center;justify-content:center;width:44px;height:44px;margin-left:auto;padding:0;border:1px solid #D5E6E7;background:#FFFFFF;color:#12303A;cursor:pointer}
 #gnav{display:none!important;width:100%;flex-direction:column;align-items:stretch!important;gap:0!important;padding-top:8px}
 header.nav-open #gnav{display:flex!important}
-#gnav a{padding:14px 4px!important;border-bottom:1px solid #E1E7E5!important}
+#gnav a{padding:14px 4px!important;border-bottom:1px solid #D5E6E7!important}
 #gnav a:last-child{margin:12px 0 4px;padding:14px!important;text-align:center;border-bottom:0!important}
 
 section>div[style*="padding: 1"],section>div[style*="padding: 9"]{padding-top:56px!important;padding-bottom:56px!important}
