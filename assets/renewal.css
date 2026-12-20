@@ -521,6 +521,8 @@ p,li,td,th,dd,dt,strong,figcaption,h4{text-wrap:pretty}
 .rc-lead{margin:0;font-size:16px;line-height:2;color:var(--ink-2)}
 .rc-note{margin:0;font-size:14px;color:var(--ink-3)}
 .rc-msg{display:flex;flex-direction:column;gap:28px}
+.rc-msg__photo{margin:0 0 4px}
+.rc-msg__photo img{display:block;width:100%;height:auto}
 .rc-msg p{margin:0;font-size:16px;line-height:2.1;color:var(--ink-2)}
 .rc-msg p.rc-sign{font-size:14px;line-height:1.85;color:var(--ink-3)}
 .rc-cards3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
