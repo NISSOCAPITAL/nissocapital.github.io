@@ -1,3 +1,5 @@
+h1,h2,h3,h4,h5,p,li,td,th,dd,dt,span,a,strong,small,figcaption{word-break:auto-phrase}
+p,li,td,th,dd,dt,strong,figcaption,h4{text-wrap:pretty}
 .nav-btn{display:none}
 @media (max-width:640px){
 header>div{padding:10px 20px!important;gap:0!important}
