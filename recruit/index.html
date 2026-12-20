@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&amp;family=Zen+Kaku+Gothic+New:wght@400;500;700&amp;family=Barlow+Condensed:wght@500;600&amp;display=swap">
-<link rel="stylesheet" href="/assets/renewal.css?v=75c63dbdc3">
+<link rel="stylesheet" href="/assets/renewal.css?v=a1c80d2610">
 </head>
 <body>
 <header class="site-header">
@@ -198,33 +198,11 @@
 <div class="wrap rc-in rc-in--entry">
 <div class="rc-head rc-head--center"><p class="label">ENTRY</p><h2 class="rc-h2">応募フォーム</h2><p class="rc-lead">必要事項をご記入のうえ、送信してください。内容を確認し、担当者よりご連絡します。</p></div>
 <div class="rc-form-box">
-<form id="entry-form" class="rc-form" novalidate>
-<div class="rc-fields">
-<div class="rc-field" role="radiogroup" aria-labelledby="f-kubun-l"><span class="rc-field__l" id="f-kubun-l">応募区分<span class="rc-req-tag">必須</span></span><span class="rc-radios"><label><input type="radio" name="kubun" value="新卒採用" required>新卒採用</label><label><input type="radio" name="kubun" value="中途採用">中途採用</label></span></div>
-<div class="rc-field"><label class="rc-field__l" for="f-name">お名前<span class="rc-req-tag">必須</span></label><input id="f-name" name="name" type="text" autocomplete="name" placeholder="例）山田 太郎" required></div>
-<div class="rc-field"><label class="rc-field__l" for="f-kana">ふりがな<span class="rc-req-tag">必須</span></label><input id="f-kana" name="kana" type="text" placeholder="例）やまだ たろう" required></div>
-<div class="rc-field"><label class="rc-field__l" for="f-birth">生年月日<span class="rc-req-tag">必須</span></label><input id="f-birth" name="birth" type="text" autocomplete="bday" placeholder="例）2004年4月1日" required></div>
-<div class="rc-field"><label class="rc-field__l" for="f-tel">電話番号<span class="rc-req-tag">必須</span></label><input id="f-tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" placeholder="例）090-1234-5678" required></div>
-<div class="rc-field"><label class="rc-field__l" for="f-email">メールアドレス<span class="rc-req-tag">必須</span></label><input id="f-email" name="email" type="email" autocomplete="email" placeholder="例）example@mail.com" required></div>
-<div class="rc-field"><label class="rc-field__l" for="f-school">学校名・学部／最終学歴<span class="rc-req-tag">必須</span></label><input id="f-school" name="school" type="text" placeholder="新卒の方は在学中の学校名・学部・卒業予定年月" required></div>
-<div class="rc-field"><label class="rc-field__l" for="f-career">職務経歴<span class="rc-req-tag rc-req-tag--opt">任意</span></label><textarea id="f-career" name="career" rows="4" placeholder="中途の方は、これまでのご経歴を簡単にご記入ください"></textarea></div>
-<div class="rc-field"><label class="rc-field__l" for="f-motive">志望動機・自己PR<span class="rc-req-tag rc-req-tag--opt">任意</span></label><textarea id="f-motive" name="motive" rows="5" placeholder="ご自由にご記入ください"></textarea></div>
+<div id="google-form"><iframe class="rc-gform" src="https://docs.google.com/forms/d/e/1FAIpQLSfsOI8mip5sRAg-Q7a_DP-b3BdzApy_XxN6W0SmFBFtuvlaHg/viewform?embedded=true" title="応募フォーム" width="100%" height="1851" style="border: 0; display: block" loading="lazy">読み込んでいます…</iframe></div>
+<p class="rc-form-alt">フォームが表示されない場合は、<a href="https://docs.google.com/forms/d/e/1FAIpQLSfsOI8mip5sRAg-Q7a_DP-b3BdzApy_XxN6W0SmFBFtuvlaHg/viewform" target="_blank" rel="noopener">こちらから別画面で開いてください</a>。</p>
+<p class="rc-form-alt rc-form-alt--s">ご入力いただいた個人情報は、<a href="/privacy/">個人情報保護方針</a>に基づき適切に取り扱います。</p>
 </div>
-<p class="rc-agree"><label><input type="checkbox" name="agree" value="同意する" required><span><a href="/privacy/" target="_blank" rel="noopener">個人情報保護方針</a>に同意する</span></label></p>
-<p class="rc-form__err" role="alert" hidden>未入力の必須項目があります。赤枠の項目をご確認ください。</p>
-<button type="submit" class="btn btn--gold rc-submit">確認画面へ進む<svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button>
-</form>
-<div class="rc-confirm" hidden>
-<p class="rc-confirm__lead">以下の内容で送信します。よろしければ「送信する」を押してください。</p>
-<dl class="rc-confirm__list"></dl>
-<div class="rc-confirm__btns"><button type="button" class="btn btn--outline rc-back">修正する</button><button type="button" class="btn btn--gold rc-send">送信する<svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button></div>
-</div>
-<div class="rc-done" hidden tabindex="-1">
-<p class="rc-done__t">ご応募ありがとうございました。</p>
-<p>内容を確認し、担当者よりご連絡します。</p>
-</div>
-</div>
-<p class="rc-entry-note">お電話でのお問い合わせ：052-855-2699<span style="white-space: nowrap">（10:00〜20:00／水曜定休）</span><br>※履歴書の添付を受け付けるかどうかは、使うフォームの仕組みに合わせて決めます。</p>
+<p class="rc-entry-note">お電話でのお問い合わせ：052-855-2699<span style="white-space: nowrap">（10:00〜20:00／水曜定休）</span><br>※履歴書は面接の際にお持ちください。</p>
 </div>
 </section>
 </main>
@@ -252,8 +230,6 @@
 <div class="site-footer__copy">© NISSO CAPITAL Co., Ltd. All Rights Reserved.</div>
 </div>
 </footer>
-<iframe name="rc-gform-sink" title="送信用" hidden></iframe>
 <script src="/assets/renewal.js?v=5a4fc2b776" defer></script>
-<script src="/assets/recruit.js?v=9aca332908" defer></script>
 </body>
 </html>

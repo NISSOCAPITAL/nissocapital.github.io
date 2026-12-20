@@ -566,41 +566,12 @@ p,li,td,th,dd,dt,strong,figcaption,h4{text-wrap:pretty}
 .rc-faq__a .rc-faq__m{color:var(--gold)}
 .rc-in--entry{max-width:1040px;padding-bottom:128px;gap:36px}
 .rc-head--center .rc-lead{font-size:15px}
-.rc-form-box{background:#FFFFFF;border:1px solid var(--line);padding:16px 48px 48px;scroll-margin-top:16px}
-.rc-form{display:flex;flex-direction:column;gap:28px}
-.rc-field{display:grid;grid-template-columns:240px minmax(0,1fr);gap:24px;align-items:start;padding:20px 0;border-bottom:1px solid var(--line)}
-.rc-field__l{font-size:15px;font-weight:700;color:var(--navy);padding-top:12px}
-.rc-req-tag{display:inline-block;background:var(--accent);color:#FFFFFF;font-size:11px;font-weight:700;padding:1px 8px;margin-left:8px;line-height:1.7;vertical-align:1px}
-.rc-req-tag--opt{background:var(--line);color:var(--navy)}
-.rc-field input[type=text],.rc-field input[type=tel],.rc-field input[type=email],.rc-field textarea{width:100%;min-height:50px;border:1px solid #B9CDD0;border-radius:0;background:#FFFFFF;padding:12px 14px;font:inherit;font-size:15px;line-height:1.6;color:var(--navy)}
-.rc-field textarea{min-height:110px;resize:vertical}
-.rc-field textarea[name=motive]{min-height:140px}
-.rc-field input::placeholder,.rc-field textarea::placeholder{color:#8A96A0;opacity:1}
-.rc-field input:focus,.rc-field textarea:focus{outline:2px solid var(--accent);outline-offset:-1px;border-color:var(--accent)}
-.rc-radios{display:flex;flex-wrap:wrap;gap:10px 28px;padding-top:10px}
-.rc-radios label,.rc-agree label{display:inline-flex;align-items:center;gap:8px;font-size:15px;color:var(--navy);cursor:pointer}
-.rc-radios input,.rc-agree input{width:18px;height:18px;margin:0;accent-color:var(--accent)}
-.rc-agree{margin:0;display:flex;justify-content:center}
-.rc-agree label{font-size:14px}
-.rc-agree a{color:var(--accent);font-weight:700}
-.rc-field.is-invalid input,.rc-field.is-invalid textarea{border-color:#C0392B;background:#FFF7F5}
-.rc-field.is-invalid .rc-field__l,.rc-agree.is-invalid label{color:#B03A2E}
-.rc-form__err{margin:0;text-align:center;font-size:14px;font-weight:700;color:#B03A2E}
-.rc-submit,.rc-send{justify-content:center;min-height:60px;width:360px;max-width:100%;align-self:center;border:0;font:inherit;font-weight:700;font-size:16px;cursor:pointer}
-.rc-confirm{padding-top:24px;display:flex;flex-direction:column;gap:24px}
-.rc-confirm[hidden],.rc-done[hidden],.rc-form[hidden],.rc-form__err[hidden]{display:none}
-.rc-confirm__lead{margin:0;font-size:15px;color:var(--ink-2)}
-.rc-confirm__list{margin:0;display:grid;grid-template-columns:240px minmax(0,1fr);border-top:1px solid var(--line)}
-.rc-confirm__list dt,.rc-confirm__list dd{padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
-.rc-confirm__list dt{font-weight:700;color:var(--navy)}
-.rc-confirm__list dd{margin:0;color:var(--ink-2);white-space:pre-wrap;overflow-wrap:anywhere}
-.rc-confirm__btns{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
-.rc-confirm__btns .btn--outline{min-height:60px;padding:0 32px;background:#FFFFFF;font:inherit;font-weight:700;font-size:16px;cursor:pointer}
-.rc-send[disabled],.rc-submit[disabled]{opacity:.5;cursor:not-allowed}
-.rc-form__pending{margin:16px 0 0;padding:14px 18px;background:var(--cream);border-left:3px solid var(--gold);font-size:14px;line-height:1.8;color:var(--navy)}
-.rc-done{padding:48px 0 16px;text-align:center}
-.rc-done p{margin:0;font-size:15px;color:var(--ink-2)}
-.rc-done p.rc-done__t{margin-bottom:8px;font-family:var(--f-serif);font-size:24px;font-weight:700;color:var(--navy)}
+.rc-form-box{background:#FFFFFF;border:1px solid var(--line);padding:clamp(20px,4vw,40px);display:flex;flex-direction:column;gap:16px}
+.rc-gform{width:100%;height:2020px}
+@media (max-width:1023px){.rc-gform{height:2100px}}
+@media (max-width:767px){.rc-gform{height:2360px}}
+.rc-form-alt{margin:0;font-size:13px;color:var(--ink-3)}
+.rc-form-alt--s{font-size:12px}
 .rc-entry-note{margin:0;font-size:13px;line-height:1.9;color:var(--ink-3)}
 
 @media (max-width:1023px){
@@ -653,16 +624,6 @@ p,li,td,th,dd,dt,strong,figcaption,h4{text-wrap:pretty}
 .rc-in--entry{padding-bottom:72px;gap:24px}
 .rc-head--center{align-items:flex-start;text-align:left}
 .rc-head--center .rc-lead{font-size:14px}
-.rc-form-box{padding:8px 18px 28px}
-.rc-field{display:flex;flex-direction:column;gap:8px;padding:16px 0}
-.rc-field__l{font-size:14px;padding-top:0}
-.rc-radios{padding-top:2px}
-.rc-submit,.rc-send{width:100%}
-.rc-confirm__list{grid-template-columns:1fr}
-.rc-confirm__list dt{padding-bottom:0;border-bottom:0;font-size:13px;color:var(--accent)}
-.rc-confirm__list dd{padding-top:4px}
-.rc-confirm__btns{flex-direction:column-reverse}
-.rc-confirm__btns .btn{width:100%;justify-content:center}
 }
 
 /* ---------- 不動産投資：スマホで年金グラフ・必要経費を1列に ---------- */
