@@ -97,3 +97,21 @@
   if (mq.addEventListener) mq.addEventListener('change', end);
   timer = setTimeout(end, 4100);
 })();
+
+(function () {
+  var root = document.documentElement;
+  var secs = document.querySelectorAll('.mv-sec');
+  if (!secs.length || !root.classList.contains('mv-anim')) return;
+  if (!('IntersectionObserver' in window)) { root.classList.remove('mv-anim'); return; }
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      e.target.classList.add('is-in');
+      io.unobserve(e.target);
+    });
+  }, { rootMargin: '0px 0px -20% 0px' });
+  Array.prototype.forEach.call(secs, function (s) { io.observe(s); });
+  Array.prototype.forEach.call(document.querySelectorAll('.mv-tile.mv-pop'), function (t) {
+    t.addEventListener('animationend', function () { t.classList.add('is-done'); });
+  });
+})();
